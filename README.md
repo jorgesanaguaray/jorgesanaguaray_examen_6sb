@@ -2,6 +2,14 @@
 
 Aplicación Flutter **AgroInsumos El Campo** de Jorge Sanaguaray Gusqui, sexto semestre, paralelo 6SB. Proyecto: `jorgesanaguaray_examen_6sb`.
 
+## Capturas de la aplicación
+
+Ejecución real en el emulador Android Pixel 5. Haz clic en una captura para verla en tamaño completo.
+
+| Acceso | Error de credenciales | Registro con datos |
+| :---: | :---: | :---: |
+| <a href="evidencias/01_login.png"><img src="evidencias/01_login.png" alt="Login de AgroInsumos con el usuario y la contraseña oculta" width="240"></a> | <a href="evidencias/02_error.png"><img src="evidencias/02_error.png" alt="Aviso Usuario o contraseña incorrectos en la pantalla de acceso" width="240"></a> | <a href="evidencias/03_registro.png"><img src="evidencias/03_registro.png" alt="Registro de Cliente con saludo y datos de nombre cédula y ciudad" width="240"></a> |
+
 ## Evidencias de la entrega
 
 - [Word con las capturas de ejecución y las comprobaciones](docs/Evidencias_Examen_LP5_Jorge_Sanaguaray.docx).
